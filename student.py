@@ -1,9 +1,10 @@
-def student_details(name, usn, college, city):
+def student_details(name, usn, college, city,email):
     return {
         "name": name,
         "usn": usn,
         "college": college,
-        "city": city
+        "city": city,
+        "email": email
     }
 
 
@@ -12,6 +13,7 @@ if __name__ == "__main__":
     usn = input("Enter USN: ")
     college = input("Enter college name: ")
     city = input("Enter city: ")
+    email = input("enter email:")
 
     s = student_details(name, usn, college, city)
 
@@ -20,3 +22,4 @@ if __name__ == "__main__":
     print("USN:", s["usn"])
     print("College:", s["college"])
     print("City:", s["city"])
+    print("email:",s["email"])
